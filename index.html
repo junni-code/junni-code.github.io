@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <title>Junaid | Creative Front-End Developer</title>
+</head>
+<body>
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <header>
+        <nav>
+            <a href="#" class="logo">Junaid.</a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <i class='bx bx-menu' id="menu-icon"></i>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>Junaid<br><span id="typed-text"></span></h1>
+            <p>Turning ideas into beautiful and interactive web experiences.</p>
+            <a href="#projects" class="cta-button">View My Work</a>
+        </section>
+
+        <section id="about">
+            <div class="about-image">
+                <img src="images/resized.png.jpg" alt="Junaid - Web Developer">
+            </div>
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>As a detail-oriented front-end developer, I specialize in building responsive and high-performance websites from the ground up. My expertise lies in HTML5, CSS3, and JavaScript, with a strong focus on creating seamless user interfaces. I am committed to delivering quality work and turning complex problems into elegant web solutions.</p>
+            </div>
+        </section>
+        
+        <section id="skills">
+            <h2 data-aos="fade-up">My Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class='bx bxl-html5'></i>
+                    <p>HTML5</p>
+                </div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class='bx bxl-css3'></i>
+                    <p>CSS3</p>
+                </div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class='bx bxl-javascript'></i>
+                    <p>JavaScript</p>
+                </div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
+                    <i class='bx bx-mobile-alt'></i>
+                    <p>Responsive Design</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 data-aos="fade-up">My Recent Work</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="images/project-1.jpg" alt="Project 1 Image">
+                    </div>
+                    <div class="project-content">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A creative personal portfolio built from scratch using modern web technologies. Features smooth animations and a responsive design.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span> <span>CSS3</span> <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-btn">Live Demo</a> <a href="#" class="project-btn">View Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="project-image">
+                        <img src="images/project-2.jpg" alt="Project 2 Image">
+                    </div>
+                    <div class="project-content">
+                        <h3>Coming Soon Project</h3>
+                        <p>A placeholder for a future amazing project. This card is ready to showcase the next web application I build.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span> <span>CSS3</span> <span>Future Tech</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-btn">Live Demo</a> <a href="#" class="project-btn">View Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 data-aos="fade-up">Get In Touch</h2>
+            <p data-aos="fade-up" data-aos-delay="200">Have a question or want to work together? Leave your details and I'll get back to you as soon as possible.</p>
+            <form id="contact-form" action="https://formspree.io/f/YOUR_UNIQUE_CODE" method="POST" data-aos="fade-up" data-aos-delay="400">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="email-btn">Send Message</button>
+            </form>
+            <div class="social-links" data-aos="fade-up" data-aos-delay="600">
+                <a href="#" target="_blank"><i class='bx bxl-linkedin-square'></i></a>
+                <a href="#" target="_blank"><i class='bx bxl-github'></i></a>
+            </div>
+        </section>
+        
+        <footer>
+            <p>© 2025 Junaid. All Rights Reserved.</p>
+        </footer>
+    </main>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script> AOS.init(); </script>
+    
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var options = {
+            strings: ['Creative Front-End Developer', 'Problem Solver', 'Lifelong Learner'],
+            typeSpeed: 50,
+            backSpeed: 25,
+            loop: true
+        };
+        var typed = new Typed('#typed-text', options);
+    </script>
+    
+    <script>
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            preloader.classList.add('hidden');
+        });
+    </script>
+    
+    <script>
+        const magneticElements = document.querySelectorAll('.social-links a');
+        magneticElements.forEach(elem => {
+            elem.addEventListener('mousemove', function(e) {
+                const pos = this.getBoundingClientRect();
+                const x = e.clientX - pos.left - pos.width / 2;
+                const y = e.clientY - pos.top - pos.height / 2;
+                this.style.transform = `translateY(-5px) translate(${x * 0.3}px, ${y * 0.5}px)`;
+            });
+            elem.addEventListener('mouseleave', function() {
+                this.style.transform = 'translate(0, 0)';
+            });
+        });
+    </script>
+    ...
+    <script>
+        const menuIcon = document.querySelector('#menu-icon');
+        const navLinks = document.querySelector('nav ul');
+
+        menuIcon.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+
+
+
+</body>
+</html>
